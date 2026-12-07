@@ -1,0 +1,229 @@
+{
+  "adapter": {
+    "chosen": null,
+    "considered": [],
+    "decision": "hold",
+    "nav": 10.0
+  },
+  "agent": {
+    "error": "HTTP 410 from nvidia_nim for model 'moonshotai/kimi-k3': {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'moonshotai/kimi-k3' has reached its end of life on 2026-10-15T08:00:00Z and is no longer available.\"}",
+    "status": "model_error"
+  },
+  "errors": [
+    "model:HTTP 410 from nvidia_nim for model 'moonshotai/kimi-k3': {\"type\":\"about:blank\",\"title\":\"Gone\",\"status\":410,\"detail\":\"The model 'moonshotai/kimi-k3' has reached its end of life on 2026-10-15T08:00:00Z and is no longer available.\"}"
+  ],
+  "executed": [],
+  "experiment_version": "v1.1",
+  "indicators": {
+    "BNB-USDT": {
+      "last": 459.91,
+      "mom_10": 0.4236085333100492,
+      "mom_30": 8.857014367203963,
+      "rsi_14": 59.42841131969747,
+      "sma_20": 456.303,
+      "sma_50": 441.255,
+      "trend": "up",
+      "vol_20": 0.9526649927765785
+    },
+    "BTC-USDT": {
+      "last": 47226.3,
+      "mom_10": 2.5169970564484556,
+      "mom_30": 10.08461538461538,
+      "rsi_14": 62.31112705816693,
+      "sma_20": 46273.009999999995,
+      "sma_50": 44716.812000000005,
+      "trend": "up",
+      "vol_20": 1.1118471837184838
+    },
+    "ETH-USDT": {
+      "last": 1468.04,
+      "mom_10": 1.6429990791450688,
+      "mom_30": 11.151996971417756,
+      "rsi_14": 67.41895773492004,
+      "sma_20": 1438.2504999999999,
+      "sma_50": 1391.4207999999999,
+      "trend": "up",
+      "vol_20": 0.862881258136854
+    },
+    "SOL-USDT": {
+      "last": 61.46,
+      "mom_10": -0.3566796368352776,
+      "mom_30": 9.378893041466462,
+      "rsi_14": 52.63157894736843,
+      "sma_20": 61.2195,
+      "sma_50": 58.7356,
+      "trend": "up",
+      "vol_20": 0.9951460984250361
+    },
+    "XRP-USDT": {
+      "last": 0.7773,
+      "mom_10": 0.9480519480519423,
+      "mom_30": 6.45028759244044,
+      "rsi_14": 54.83870967741936,
+      "sma_20": 0.770035,
+      "sma_50": 0.749966,
+      "trend": "up",
+      "vol_20": 1.0578673917368007
+    }
+  },
+  "market": {
+    "BNB-USDT": {
+      "price": 459.91,
+      "source": "okx_public",
+      "symbol": "BNB-USDT",
+      "ts_ms": 1796616304767
+    },
+    "BTC-USDT": {
+      "price": 47231.7,
+      "source": "okx_public",
+      "symbol": "BTC-USDT",
+      "ts_ms": 1796616304663
+    },
+    "ETH-USDT": {
+      "price": 1467.78,
+      "source": "okx_public",
+      "symbol": "ETH-USDT",
+      "ts_ms": 1796616305132
+    },
+    "SOL-USDT": {
+      "price": 61.46,
+      "source": "okx_public",
+      "symbol": "SOL-USDT",
+      "ts_ms": 1796616305267
+    },
+    "XRP-USDT": {
+      "price": 0.7773,
+      "source": "okx_public",
+      "symbol": "XRP-USDT",
+      "ts_ms": 1796616305360
+    }
+  },
+  "pnl": {
+    "nav": 10.0,
+    "realized_pnl": 0.0,
+    "total_pnl": 0.0,
+    "unrealized_pnl": 0
+  },
+  "portfolio_after": {
+    "cash": 10.0,
+    "daily_orders": 0,
+    "day": "2026-12-07",
+    "day_equity": 10.0,
+    "ends_ms": 1791837209834,
+    "halted": false,
+    "last_equity": 10.0,
+    "last_run_hash": "c1467e47be01e4a2c6519a0042aebc3b3d94af3377d950399cc7c2e0c4eb5049",
+    "market": {
+      "BNB-USDT": {
+        "price": 459.91,
+        "source": "okx_public",
+        "symbol": "BNB-USDT",
+        "ts_ms": 1796616304767
+      },
+      "BTC-USDT": {
+        "price": 47231.7,
+        "source": "okx_public",
+        "symbol": "BTC-USDT",
+        "ts_ms": 1796616304663
+      },
+      "ETH-USDT": {
+        "price": 1467.78,
+        "source": "okx_public",
+        "symbol": "ETH-USDT",
+        "ts_ms": 1796616305132
+      },
+      "SOL-USDT": {
+        "price": 61.46,
+        "source": "okx_public",
+        "symbol": "SOL-USDT",
+        "ts_ms": 1796616305267
+      },
+      "XRP-USDT": {
+        "price": 0.7773,
+        "source": "okx_public",
+        "symbol": "XRP-USDT",
+        "ts_ms": 1796616305360
+      }
+    },
+    "mode": "paper",
+    "peak_equity": 10.0,
+    "policy_hash": "e38cadc14e22b58ae4a45eca54324a094ca22ec6f4e282e3fe4428cecec25c98",
+    "positions": {},
+    "revision": 2558,
+    "schema_version": 1,
+    "started_ms": 1789245209834
+  },
+  "portfolio_before": {
+    "cash": 10.0,
+    "daily_orders": 0,
+    "day": "2026-12-07",
+    "day_equity": 10.0,
+    "ends_ms": 1791837209834,
+    "halted": false,
+    "last_equity": 10.0,
+    "last_run_hash": "447102580049bad973f7f6364f256f9940af9d465103e02e70a829961ec16689",
+    "market": {
+      "BNB-USDT": {
+        "price": 459.84,
+        "source": "okx_public",
+        "symbol": "BNB-USDT",
+        "ts_ms": 1796616302165
+      },
+      "BTC-USDT": {
+        "price": 47213.5,
+        "source": "okx_public",
+        "symbol": "BTC-USDT",
+        "ts_ms": 1796616300967
+      },
+      "ETH-USDT": {
+        "price": 1467.84,
+        "source": "okx_public",
+        "symbol": "ETH-USDT",
+        "ts_ms": 1796616301272
+      },
+      "SOL-USDT": {
+        "price": 61.44,
+        "source": "okx_public",
+        "symbol": "SOL-USDT",
+        "ts_ms": 1796616301567
+      },
+      "XRP-USDT": {
+        "price": 0.7771,
+        "source": "okx_public",
+        "symbol": "XRP-USDT",
+        "ts_ms": 1796616302359
+      }
+    },
+    "mode": "paper",
+    "peak_equity": 10.0,
+    "policy_hash": "e38cadc14e22b58ae4a45eca54324a094ca22ec6f4e282e3fe4428cecec25c98",
+    "positions": {},
+    "revision": 2557,
+    "schema_version": 1,
+    "started_ms": 1789245209834
+  },
+  "proposal": {
+    "action": "HOLD",
+    "agent": "kimi-k3",
+    "created_ms": 1796616305192,
+    "expected_revision": 2557,
+    "id": "experiment-aggressive-2026-12-07T04Z",
+    "notional": 0,
+    "reason": "no actionable candidate",
+    "symbol": "BTC-USDT"
+  },
+  "recorded_ms": 1796616305192,
+  "recorded_utc": "2026-12-07T04:05:05.192000Z",
+  "revision_after": 2558,
+  "revision_before": 2557,
+  "risk_exits": [],
+  "risk_result": {
+    "equity": 10.0,
+    "fills": [],
+    "hash": "c1467e47be01e4a2c6519a0042aebc3b3d94af3377d950399cc7c2e0c4eb5049",
+    "previous_hash": "447102580049bad973f7f6364f256f9940af9d465103e02e70a829961ec16689",
+    "reason": "hold",
+    "status": "held"
+  },
+  "run_id": "experiment-aggressive-2026-12-07T04Z"
+}
